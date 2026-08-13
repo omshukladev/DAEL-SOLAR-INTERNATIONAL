@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+
+# env — never commit real secrets
+.env
+.env.*
+!.env.example
+
+# build output
+dist/
+build/
+
+# coverage
+coverage/
+
+# misc
+*.log
+.DS_Store
+
+.commandcode
+
